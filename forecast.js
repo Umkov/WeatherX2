@@ -3,8 +3,8 @@
 const GRID_ROWS = 20;
 const GRID_COLS = 30;
 const GRID_SPACING = 1;
-const CENTER_LAT = 20;
-const CENTER_LON = 110;
+const CENTER_LAT = 35;
+const CENTER_LON = 95;
 
 const ISOBAR_INTERVAL = 4;
 
